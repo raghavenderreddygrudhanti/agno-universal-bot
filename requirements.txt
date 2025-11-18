@@ -1,0 +1,9 @@
+openai
+python-dotenv
+agno
+fastapi
+ag-ui-protocol
+uvicorn
+streamlit
+hackernews_tools
+DuckDuckGoTools
